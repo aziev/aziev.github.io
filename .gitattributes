@@ -1,0 +1,6 @@
+# LF line endings in the repository and in the working tree, on every OS.
+# Overrides core.autocrlf, so Windows and WSL checkouts look the same to git and the IDE.
+* text=auto eol=lf
+
+*.png binary
+*.ico binary
